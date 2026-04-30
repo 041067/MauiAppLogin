@@ -8,7 +8,7 @@ namespace MauiAppLogin
         {
             InitializeComponent();
 
-            MainPage = new MainPage();
+            MainPage = new Login(); //Lembrar de colocar amanhã o AppShell
         }
 
         protected override Window CreateWindow(IActivationState? activationState)
@@ -22,3 +22,7 @@ namespace MauiAppLogin
         }
     }
 }
+
+//Primeiro arquivo a ser tralhado amanhã App.xaml.cs
+//Depois eu adiciono novas telas Login e Protegida
+// Lembrar de criar a classe DadosUsuario para armazenar os dados dos usuários no arquivo Login.xaml.cs
